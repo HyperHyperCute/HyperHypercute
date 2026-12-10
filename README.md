@@ -3,7 +3,7 @@
 
 
 <details>
-  <summary> 　　 ִ  ۫  　　　𔔀 　　<img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#b06f86} \space  ࣪ ˖ la　 \space .   ֺ la \space la .   ֺ  .˚\space 𝑙i nk𝑠 \space  (◡‿◡✿) 　 ׅ  　 ·}$$ </summary>
+  <summary> 　　 ִ  ۫  <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　𔔀 　　<img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#b06f86} \space  ࣪ ˖ la　 \space .   ֺ la \space la .   ֺ  .˚}$$ 𝑙i nk𝑠  (◡‿◡✿) 　 ׅ  　 · </summary>
 <img width="40" alt="PO POPOP" src="https://github.com/user-attachments/assets/063c5f0a-ec2f-4895-bd8c-7b46e174b0da" /> 
     $${\color{#fca3c6} (⸝⸝๑  ̫ ๑⸝⸝⸝)   \space sign  \space ata! \space n \space rea d \space rent r y! \space and \space prns.cc ! ׅ}$$
   
