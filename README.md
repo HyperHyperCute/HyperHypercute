@@ -1,4 +1,4 @@
-<img width="250" align=left alt="i dont know in life" src="https://github.com/user-attachments/assets/6f3af192-fef0-4c14-a7ed-d14dbf9ccb3f" />
+<img width="400" align=center alt="bunbunbunbun" src="https://github.com/user-attachments/assets/1dca1274-2b81-41da-9e78-b1d394a1d80d" />
 
 
 
