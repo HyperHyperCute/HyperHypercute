@@ -1,9 +1,9 @@
-<img width="400" align=center alt="bunbunbunbun" src="https://github.com/user-attachments/assets/1dca1274-2b81-41da-9e78-b1d394a1d80d" />
+<img width="400" align=left alt="bunbunbunbun" src="https://github.com/user-attachments/assets/1dca1274-2b81-41da-9e78-b1d394a1d80d" />
 
 
 
 <details>
-  <summary> <img width="50" alt="Y oU CALLme on hte telephone" src="https://github.com/user-attachments/assets/26420b04-fc1a-4298-9a7a-b09f8897dab5" /> $${\color{#b06f86} \space  ࣪ ˖ cl ick　 \space 4 \space my  .˚\space 𝑙i nk𝑠 \space  ❛ᴗ❛ 　 ׅ  　 ·}$$ </summary>
+  <summary> 　　 ִ  ۫  　　　𔔀 　　<img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#b06f86} \space  ࣪ ˖ la　 \space .   ֺ la \space la .   ֺ  .˚\space 𝑙i nk𝑠 \space  (◡‿◡✿) 　 ׅ  　 ·}$$ </summary>
 <img width="40" alt="PO POPOP" src="https://github.com/user-attachments/assets/063c5f0a-ec2f-4895-bd8c-7b46e174b0da" /> 
     $${\color{#fca3c6} (⸝⸝๑  ̫ ๑⸝⸝⸝)   \space sign  \space ata! \space n \space rea d \space rent r y! \space and \space prns.cc ! ׅ}$$
   
