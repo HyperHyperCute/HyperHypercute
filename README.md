@@ -1,14 +1,9 @@
 <img width="350" align=left alt="bunbunbunbun" src="https://github.com/user-attachments/assets/1dca1274-2b81-41da-9e78-b1d394a1d80d" />
 
 
-
-<details>
-  <summary> 　　 ִ <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　 　 ˖　  ֺ  . <img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#ff5394} la .   ֺ  .˚}$$ 𝑙i nk𝑠  (◡‿◡✿) 　 ׅ  　 · </summary>
-<img width="40" alt="PO POPOP" src="https://github.com/user-attachments/assets/063c5f0a-ec2f-4895-bd8c-7b46e174b0da" /> 
-  
+                         <img width="300" alt="cutediv" src="https://github.com/user-attachments/assets/1cb5b8b6-dbfd-44aa-a08a-0cb4b33c205e" />
 
 
-</details>
 
 <table>
   <tr>
@@ -27,6 +22,12 @@ $${\color{#ff5394} (▽◕ ᴥ ◕▽)  \space Muni  \space Ohnaruto! \space ─
 </td>
 </tr>
 </table>
-<img width="300"  alt="cutediv" src="https://github.com/user-attachments/assets/1cb5b8b6-dbfd-44aa-a08a-0cb4b33c205e" />
 
+<details>
+  <summary> 　　 ִ <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　 　 ˖　  ֺ  . <img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#ff5394} la .   ֺ  .˚}$$ c/ ick  (◡‿◡✿) 　 ׅ  　 · </summary>
+  
+<details>
+  <summary> 　　 　　<img width="30" alt="nyaaaaaaaaa" src="https://github.com/user-attachments/assets/d2fcb8a8-a4a2-4065-8dc6-ec5cd1888aa4" /> 　　$${\color{#f5c9db} mi l .   ֺ  inkss}$$ </summary>
+</details>
 
+</details>
