@@ -3,18 +3,17 @@
 
 
 <details>
-  <summary> 　　 ִ  ۫  <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　𔔀 　　<img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#b06f86} \space  ࣪ ˖ la　 \space .   ֺ la \space la .   ֺ  .˚}$$ 𝑙i nk𝑠  (◡‿◡✿) 　 ׅ  　 · </summary>
+  <summary> 　　 ִ <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　 　 ˖　  ֺ  . <img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" /> $${\color{#ff5394} \space  ࣪ ˖ la　 \space .   ֺ la \space la .   ֺ  .˚}$$ 𝑙i nk𝑠  (◡‿◡✿) 　 ׅ  　 · </summary>
 <img width="40" alt="PO POPOP" src="https://github.com/user-attachments/assets/063c5f0a-ec2f-4895-bd8c-7b46e174b0da" /> 
-    $${\color{#fca3c6} (⸝⸝๑  ̫ ๑⸝⸝⸝)   \space sign  \space ata! \space n \space rea d \space rent r y! \space and \space prns.cc ! ׅ}$$
   
-  [ata](https://rabbitta.atabook.org/) 
+
 
 </details>
 
 <table>
   <tr>
       <td>
-      $${\color{#555252} /ᐠ｡‸｡ᐟ\ \space ๋࣭ \space you \space realiz e d \space , , it \space haven't \space y ou ?   ׅ}$$ <img width="20" alt="you feel so far awya" src="https://github.com/user-attachments/assets/1a9d8b6b-bacd-469b-a2c4-ddf6e099487c" />
+      $${\color{#bb84b1} i m \space ๋࣭  th \space 　 e \space one \space a n d \space , , on ly \space mUNI \space  ! \space !   ׅ}$$ 
 
 
         
@@ -22,7 +21,7 @@
   
   $${\color{#fca3c6} (✿◠‿◠)   \space isnt  \space made \space of \space love \space ! \space and \space dreams ! ׅ}$$
  
-<img width="25" alt="note" src="https://github.com/user-attachments/assets/60d31bfe-5f36-4e80-9299-f29a755ad0e2" /> $${\color{#f7f4f7} thats \space right,   \space im \space made \space of    \space meat!' 𓏼  ׅ}$$
+<img width="25" alt="popillititiiktlt" src="https://github.com/user-attachments/assets/f5774594-8a2e-4d3d-a22e-0ad569d765b7" />
 
 
 </td>
