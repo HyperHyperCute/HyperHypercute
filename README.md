@@ -14,7 +14,7 @@
         
      <img width="20" alt="ca" src="https://github.com/user-attachments/assets/8130f5dc-2938-4ad1-b3ca-c760a5dbf420" /> $${\color{#fef7f0}  in   \space    HeaVen  \space AnD \space earth! \space　﹒౿      ₎  ₎}$$
       
-$${\color{#ff5394} (▽◕ ᴥ ◕▽)  \space Muni  \space Ohnaruto! \space ─ \space Hope \space ur \space writing\space that \space down˙𓈒ꩰ ׅ}$$     <img width="25" alt="popillititiiktlt" src="https://github.com/user-attachments/assets/f5774594-8a2e-4d3d-a22e-0ad569d765b7" />
+$${\color{#ff5394} (▽◕ ᴥ ◕▽)  \space Muni  \space Ohnaruto! \space ─ }$$     <img width="25" alt="popillititiiktlt" src="https://github.com/user-attachments/assets/f5774594-8a2e-4d3d-a22e-0ad569d765b7" />
 
      $${\color{#ee9eb8}  Hope \space ur \space writing\space that \space down˙𓈒ꩰ ׅ}$$
  
