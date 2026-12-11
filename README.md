@@ -25,16 +25,20 @@ $${\color{#ff5394} (▽◕ ᴥ ◕▽)  \space Muni  \space Ohnaruto! \space ─
 </table>
 
 <details>
-  <summary> 　　 ִ <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　 　 ˖　  ֺ  . <img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" />       c/ ick  (◡‿◡✿) 　 ׅ  　 · </summary>
+  <summary> 　　 ִ <img width="30" alt="socute" src="https://github.com/user-attachments/assets/497357e2-042f-402d-aa44-05c02ac2157c" />　 ˖  <img width="40" alt="lciclcikclick me now" src="https://github.com/user-attachments/assets/5efbd6ea-d32a-4605-b539-91f71ffa88f8" />    $${\color{#c1aacc} ˖　  ֺ · }$$ </summary>
   
 <details>
-  <summary> 　　 　　<img width="30" alt="nyaaaaaaaaa" src="https://github.com/user-attachments/assets/d2fcb8a8-a4a2-4065-8dc6-ec5cd1888aa4" />            ◡◡　　$${\color{#f5c9db}   ֺ l inkss .˚  }$$   </summary>
+  <summary> 　　 　　<img width="30" alt="nyaaaaaaaaa" src="https://github.com/user-attachments/assets/d2fcb8a8-a4a2-4065-8dc6-ec5cd1888aa4" />            $${\color{#6bc5d8} ◡◡　　   ֺ l inkss .˚}$$     </summary>
 
 
 <div align=center>
 
-  [新book](https://rabbitta.atabook.org)   ּ̣̣̣֦⑅ᩙ ۪۪𓈒ֺ  [rentry](https://rentry.co/munirins) ◟[prns.cc](https://pronouns.cc/@HyperHyperCute) ◡◡ [guns](https://guns.lol/HyperHyperCute)
+  [新book](https://rabbitta.atabook.org) $${\color{#c2acd0}  ּ̣̣̣֦⑅ᩙ ۪۪𓈒ֺ }$$ [rentry](https://rentry.co/munirins) $${\color{#c2acd0} 𓏼 }$$ [prns.cc](https://pronouns.cc/@HyperHyperCute) $${\color{#c2acd0} ◡◡}$$ [guns](https://guns.lol/HyperHyperCute)
 
+</details>
+
+<details>
+  <summary> </summary>
 </details>
 
 </details>
