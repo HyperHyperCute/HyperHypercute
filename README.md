@@ -4,7 +4,7 @@ call me riuo or kenzie.
 ## retheme in process
 links
 
-[ata](https://rabitta.atabook.org) [rentry](https://rentry.co/munirins) [guns](https://guns.lol/hyperhypercute)
+[ata](https://rabbitta.atabook.org) [rentry](https://rentry.co/munirins) [guns](https://guns.lol/hyperhypercute)
 
 most of my socials are hyperhypercute, so js search em up
 
